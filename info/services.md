@@ -20,7 +20,7 @@ nav_order: 3
 | The IEEE/ACM International Conference on Software Engineering (ICSE), Research Papers Track, [2025](https://conf.researchr.org/track/icse-2025/icse-2025-research-track), [2026](https://conf.researchr.org/track/icse-2026/icse-2026-research-track), [2027](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)| 
 | IEEE/ACM International Conference on Automated Software Engineering (ASE), Research Papers Track, [2023](https://conf.researchr.org/track/ase-2023/ase-2023-papers?), [2024](https://conf.researchr.org/track/ase-2024/ase-2024-research), [2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers), [2026](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)|
 | The ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Research Papers Track, [2023](https://2023.esec-fse.org/track/fse-2023-research-papers), [2026](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers), [2027](https://conf.researchr.org/track/fse-2027/fse-2027-papers)| 
-| The International Conference on Mining Software Repositories (MSR), Technical Track, [2023](https://conf.researchr.org/track/msr-2023/msr-2023-technical-papers), [2024](https://2024.msrconf.org/track/msr-2024-technical-papers), [2025](https://2025.msrconf.org/track/msr-2025-technical-papers), [2026](https://2026.msrconf.org/track/msr-2026-technical-papers)| 
+| The International Conference on Mining Software Repositories (MSR), Technical Track, [2023](https://conf.researchr.org/track/msr-2023/msr-2023-technical-papers), [2024](https://2024.msrconf.org/track/msr-2024-technical-papers), [2025](https://2025.msrconf.org/track/msr-2025-technical-papers), [2026](https://2026.msrconf.org/track/msr-2026-technical-papers), [2027](https://2027.msrconf.org/track/msr-2027-technical-papers)| 
 | The International Symposium on Empirical Software Engineering and Measurement (ESEM), Emerging Results, Vision and Reflection Papers Track, [2023](https://conf.researchr.org/track/esem-2023/esem-2023-emerging-results-vision-and-reflection-papers)| 
 | IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM), Research Track, [2023](http://www.ieee-scam.org/2023/#cfpresearchtrack) |
 | The International Workshop on Load Testing and Benchmarking of Software Systems (LTB), [2023](https://ltb2023.github.io/)| 
@@ -52,13 +52,12 @@ nav_order: 3
 
 ## Workshop Organizer
 
-| Workshop on AI for Software Performance and Performance Engineering for AI Systems (in conjunction with ICSE 2027), 2027 |
+| Workshop on AI for Software Performance and Performance Engineering for AI Systems (in conjunction with ICSE 2027), [2027](https://conf.researchr.org/home/aiperf-2027) |
 | Workshop on Embodied and Safe-Assured Robotic Systems (in conjunction with NeurIPS 2025), [2025](https://e-sars.github.io/)|
 
 ## PC Chair
 
 | International Conference on Predictive Models and Data Analytics in Software Engineering ([PROMISE](https://conf.researchr.org/home/promise-2025)), 2025 |
-
 
 ## Publicity Chair
 
