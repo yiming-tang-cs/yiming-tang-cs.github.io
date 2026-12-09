@@ -9,6 +9,7 @@ nav_order: 2
 
 ----
 
+|Haonan Zhang, Kundi Yao, Lizhi Liao, **Yiming Tang**, Weiyi Shang, Nidhi Narula, Catalin Sporea, Andrei Toma and Sarah Sajedi. Adopting Web GUI Test Automation with a Manual Testing Team: An Industrial Experience Report. In  *IEEE International Conference on Software Analysis, Evolution and Reengineering*, SANER ’27. Industrial Track. To appear.|
 |<u>Zhiyuan Chen</u>, <u>Vanessa Nava-Camal</u>, Ahmad Suleiman, **Yiming Tang**, Daqing Hou and Weiyi Shang. An Empirical Study on the Capability of LLMs in Decomposing Bug Reports. *Science of Computer Programming*. [PDF](https://www.sciencedirect.com/science/article/pii/S016764232600122X). |
 |<u>Zhiyuan Chen</u>, <u>Love Jayesh Ahir</u>, Ahmad Suleiman, Kundi Yao, **Yiming Tang**, Weiyi Shang and Daqing Hou. Do Privacy Policies Match with the Logs? An Empirical Study of Privacy Disclosure in Android Application Logs. In *the International Conference on Evaluation and Assessment in Software Engineering*, EASE ’26. [PDF](https://arxiv.org/html/2604.18552). |
 |Yixi Zhao, Kundi Yao, **Yiming Tang** and Weiyi Shang. An Empirical Study of Privacy Leakage Vulnerability in Third-Party Android Logs Libraries. In  *IEEE International Conference on Software Analysis, Evolution and Reengineering*, SANER ’26. [PDF](https://ece.uwaterloo.ca/~wshang/pubs/SANER2026_Yixi.pdf). |
