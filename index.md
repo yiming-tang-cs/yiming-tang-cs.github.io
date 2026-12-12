@@ -31,12 +31,11 @@ I am looking for **self-motivated** Ph.D., Master's and undergraduate students. 
 
 ## News
 
+📣 [12/2026] Paper accepted at [SANER Industrial Track](https://conf.researchr.org/track/saner-2027/saner-2027-industrial-track).   <br/><br/>
+📣 [11/2026] Our special issue proposal has been accepted by [IEEE Software](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=52)! We look forward to your contributions to the special issue on **“Observability for AI-Enabled Software Systems.”** <br/><br/>
 📣 [08/2026] Paper accepted at [SCP](https://dl.acm.org/journal/scpr).   <br/><br/>
 📣 [08/2026] I will serve as the Web Co-Chair for [ISSRE 2027](https://conf.researchr.org/home/issre-2027). <br/><br/>
 📣 [05/2026] Received the [PHT180 PDAP Stage I award](https://www.rit.edu/pht180/). <br/><br/>
-📣 [03/2026] Paper accepted at [EASE ’26](https://conf.researchr.org/track/ease-2026/ease-2026-research-papers).   <br/><br/>
-📣 [12/2025] Paper accepted at [SANER ’26](https://conf.researchr.org/home/saner-2026).   <br/><br/>
-📣 [11/2025] I will serve on the review committee of [TOSEM](https://dl.acm.org/journal/tosem/editorial-board).   <br/><br/>
 {: .fs-3 .ls-10 .code-example }
 
 ## Contact
