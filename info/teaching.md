@@ -10,12 +10,8 @@ nav_order: 4
 
 ## Teaching at RIT
 
-| Collaborative Software Development | Fall 2026 |
-| Collaborative Software Development | Spring 2026 |
-| Model-Driven Development| Fall 2025 |
-| Collaborative Software Development | Spring 2025 |
-| Model-Driven Development| Fall 2024 |
-| Collaborative Software Development | Spring 2024 |
+| Collaborative Software Development | Spring 2024, Spring 2025, Spring 2026, Fall 2026   |
+| Model-Driven Development| Fall 2024, Fall 2025 |
 | Introduction to Software Engineering | Fall 2023|
 
 
